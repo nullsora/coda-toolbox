@@ -1,0 +1,9 @@
+dist
+dist-ssr
+coverage
+node_modules
+src-tauri
+pnpm-lock.yaml
+*.md
+src/components.d.ts
+src/auto-imports.d.ts

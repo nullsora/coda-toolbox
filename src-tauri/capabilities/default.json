@@ -1,0 +1,24 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Capability for the main window",
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "core:default",
+    "core:window:allow-close",
+    "core:window:allow-toggle-maximize",
+    "core:window:allow-minimize",
+    "opener:default",
+    "fs:default",
+    "fs:allow-read",
+    "fs:allow-exists",
+    "dialog:default",
+    "dialog:allow-open",
+    "clipboard-manager:default",
+    "process:default",
+    "process:allow-exit",
+    "process:allow-restart"
+  ]
+}
